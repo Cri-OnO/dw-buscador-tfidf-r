@@ -1,0 +1,61 @@
+consulta,doc_id,grado,motivo
+Q1,D01,3,Tramita pedidos y ventas por web
+Q1,D02,3,Tienda virtual que habilita la venta
+Q1,D03,2,Digitaliza el pedido en el local
+Q1,D04,2,Canal móvil de comercialización y reparto
+Q1,D05,1,Describe el circuito comercial sin tienda digital
+Q1,D06,1,Las ventas alimentan un sistema de existencias
+Q1,D07,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q1,D08,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q1,D09,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q1,D10,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q1,D11,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q1,D12,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q1,D13,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q1,D14,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q1,D15,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q1,D16,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q1,D17,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q1,D18,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q1,D19,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q1,D20,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q2,D01,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q2,D02,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q2,D03,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q2,D04,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q2,D05,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q2,D06,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q2,D07,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q2,D08,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q2,D09,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q2,D10,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q2,D11,3,Integra el monitoreo de un cultivo con el control de riego
+Q2,D12,2,Mide humedad del suelo para cuidados del cultivo
+Q2,D13,3,Vincula humedad del suelo y control del riego
+Q2,D14,3,Automatiza directamente el riego de una florícola
+Q2,D15,1,Supervisa humedad para fumigación
+Q2,D16,1,Monitoriza agua y cultivo en acuaponía
+Q2,D17,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q2,D18,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q2,D19,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q2,D20,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q3,D01,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q3,D02,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q3,D03,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q3,D04,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q3,D05,1,Prioriza artículos al recibir pedidos
+Q3,D06,3,Combina existencias y políticas de reposición
+Q3,D07,2,Permite localizar y consultar existencias
+Q3,D08,3,Define niveles y puntos de reposición
+Q3,D09,3,Analiza rotación y abastecimiento
+Q3,D10,2,Comprueba existencias antes de solicitar materiales
+Q3,D11,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q3,D12,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q3,D13,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q3,D14,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q3,D15,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q3,D16,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q3,D17,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q3,D18,0,El objetivo principal del trabajo no aborda la intención de consulta
+Q3,D19,1,El inventario forma parte de un sistema clínico
+Q3,D20,0,El objetivo principal del trabajo no aborda la intención de consulta
