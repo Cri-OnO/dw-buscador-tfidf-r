@@ -21,7 +21,7 @@ La primera ejecución descarga el modelo español AnCora de Universal Dependenci
 | [datos](datos/) | Veinte síntesis de elaboración propia de publicaciones reales, sus fichas institucionales, tres consultas y 60 juicios manuales fijados antes de ejecutar el ranking. |
 | [scripts](scripts/) | Script completo en R, incluida la función interactiva `buscar()`. |
 | [resultados](resultados/) | Índice invertido, vocabulario, lemas, pesos de consulta, rankings completos, nDCG y versiones del entorno. |
-| [graficos](graficos/) | Dos figuras generadas con ggplot2 y una captura del visor de RStudio. |
+| [graficos](graficos/) | Dos figuras de ggplot2 y dos capturas de RStudio con los pesos TF-IDF y la evaluación nDCG. |
 | [informe](informe/) | Informe en PDF y Word con enlaces a los materiales. |
 
 Las etiquetas del catálogo son abreviadas. El motor indexa exclusivamente las síntesis incluidas en `resumenes.csv`. Cada fila de `catalogo.csv` enlaza la ficha original. Los temas abarcan comercio, inventarios, riego y otros proyectos de contraste. El PIS de tiendas web para emprendedores de Ecuador orientó la intención de la primera consulta.
